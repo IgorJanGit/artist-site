@@ -1,0 +1,14 @@
+{
+  "artworks": [
+    { "title": "Golden retriever, oil", "year": "2026", "image": "https://placehold.co/800x1000/e9e5de/8a7f72?text=Portrait+1" },
+    { "title": "Beagle mix, watercolour", "year": "2026", "image": "https://placehold.co/800x1000/e9e5de/8a7f72?text=Portrait+2" },
+    {
+      "title": "Memorial portrait",
+      "year": "2026",
+      "image": "https://placehold.co/800x1000/e9e5de/8a7f72?text=Portrait+3",
+      "credit": "Photographer Name",
+      "creditUrl": "https://example.com",
+      "creditNote": "Used with permission"
+    }
+  ]
+}
