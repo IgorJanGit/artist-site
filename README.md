@@ -91,7 +91,7 @@ The gallery then shows "Based on a photo by Jane Doe (Used with permission)" und
 - Plain HTML, CSS and a little JavaScript: no framework, no build step.
 - **Hosting:** Netlify (free plan).
 - **Form emails:** Netlify Forms.
-- **Photo uploads (planned):** [Pages CMS](https://pagescms.org). The artist is invited by email and edits through a simple web page, with no GitHub account needed. Photo credit appears there as plain "Photographer" and "Link" boxes, so the artist never edits `gallery.json` by hand.
+- **Photo uploads:** [Pages CMS](https://pagescms.org). The artist is invited by email and edits through a simple web page, with no GitHub account needed. Photo credit appears there as plain "Photographer" and "Link" boxes, so the artist never edits `gallery.json` by hand.
 
 ## Project structure
 
@@ -142,7 +142,7 @@ Opening the HTML file by double-clicking it will not load the gallery, because b
 ## Roadmap
 
 - [x] Step 1: Starter site (gallery, about, request form)
-- [ ] Step 2: Admin page so the artist can upload photos (Pages CMS, artist invited by email)
+- [x] Step 2: Admin page so the artist can upload photos (Pages CMS, `.pages.yml`; artist invited by email)
 - [ ] Step 3: Real content: artist name, bio, prices, artwork
 - [ ] Test every page and the form on a real phone
 - [ ] Step 4: Deploy to Netlify, set up form emails, connect domain, write the artist's how-to guide (short, with screenshots, phone and computer)

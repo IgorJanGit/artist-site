@@ -1,0 +1,51 @@
+# Pages CMS (https://pagescms.org): the artist's upload page.
+# The artist is invited by email and edits the gallery in a simple web form.
+# Saving there commits to GitHub, and Netlify redeploys the site.
+
+media:
+  input: images/gallery
+  output: /images/gallery
+  extensions: [jpg, jpeg, png, webp]
+
+content:
+  - name: gallery
+    label: Gallery
+    type: file
+    path: content/gallery.json
+    format: json
+    fields:
+      - name: artworks
+        label: Artworks
+        description: 'Each item is one piece in the gallery. The first item shows first. Tap **Add an entry** to add a new piece.'
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {title}'
+        fields:
+          - name: image
+            label: Photo of the artwork
+            description: 'Upload a photo from your phone or computer (JPG or PNG).'
+            type: image
+            required: true
+          - name: title
+            label: Title
+            description: 'For example: Golden retriever, oil'
+            type: string
+            required: true
+          - name: year
+            label: Year
+            description: 'For example: 2026'
+            type: string
+          - name: credit
+            label: Photographer (if based on someone else's photo)
+            description: 'Leave empty if you or the client took the photo.'
+            type: string
+          - name: creditUrl
+            label: Photographer's link
+            description: 'Optional. Starts with https://'
+            type: string
+          - name: creditNote
+            label: Credit note
+            description: 'Optional. For example: Used with permission'
+            type: string
