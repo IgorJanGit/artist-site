@@ -128,3 +128,12 @@ form button { grid-column:1 / -1; width:100%; padding:.85rem; font-size:1.05rem;
 @media (max-width: 380px) {
   .gallery { grid-template-columns:1fr; }
 }
+
+/* Pop-up shown before the request form is sent */
+dialog.confirm { border:0; padding:2rem; max-width:32rem; width:calc(100% - 2rem); background:var(--paper); color:var(--ink); box-shadow:0 20px 60px rgba(0,0,0,.25); }
+dialog.confirm::backdrop { background:rgba(20,20,20,.55); }
+dialog.confirm h3 { font-size:1.6rem; }
+dialog.confirm p { white-space:pre-line; margin:0 0 1.5rem; }
+.confirm-actions { display:flex; flex-wrap:wrap; gap:.75rem; }
+.confirm-actions .btn-light { border:1px solid var(--line); }
+@media (max-width:600px) { .confirm-actions .btn { flex:1 1 100%; padding:.8rem 1rem; } }

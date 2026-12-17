@@ -107,6 +107,7 @@ artist-site/
 ├── css/style.css         All styles
 ├── js/gallery.js         Loads the gallery from JSON
 ├── js/site-text.js       Fills page text and home pictures from content/site.json
+├── js/send-confirm.js    Pop-up shown before the request form is sent (off while its text is empty)
 ├── content/site.json     All page text and home pictures (edited in Pages CMS > Site text)
 ├── .pages.yml            Pages CMS setup: Gallery and Site text sections
 ├── content/gallery.json  List of artworks (title, year, image)

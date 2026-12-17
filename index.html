@@ -85,6 +85,16 @@
           <label class="full check"><input type="checkbox" name="photo_permission" value="yes"> I took this photo, or I have permission to use it</label>
           <button class="btn btn-light" type="submit">Submit</button>
         </form>
+        <!-- Pop-up shown before a request is sent. Text comes from content/site.json
+             (Pages CMS > Site text > Home page). Skipped while the message is empty. -->
+        <dialog id="send-confirm" class="confirm" aria-labelledby="confirm-title">
+          <h3 id="confirm-title"></h3>
+          <p id="confirm-text"></p>
+          <div class="confirm-actions">
+            <button type="button" class="btn" id="confirm-send">Send request</button>
+            <button type="button" class="btn btn-light" id="confirm-back">Go back</button>
+          </div>
+        </dialog>
       </div>
     </section>
 
@@ -103,5 +113,6 @@
     </div>
   </footer>
   <script src="js/site-text.js"></script>
+  <script src="js/send-confirm.js"></script>
 </body>
 </html>

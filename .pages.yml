@@ -157,6 +157,20 @@ content:
           - name: contactText
             label: "Request form text"
             type: text
+          - name: confirmTitle
+            label: "Pop-up before sending: title"
+            description: "Shown when someone clicks Submit on the request form, before it is sent."
+            type: string
+          - name: confirmText
+            label: "Pop-up before sending: message"
+            description: "Leave empty to turn the pop-up off. For example: I reply within 3 days. A 50% deposit is needed to start."
+            type: text
+          - name: confirmSend
+            label: "Pop-up button to send"
+            type: string
+          - name: confirmBack
+            label: "Pop-up button to go back"
+            type: string
           - name: bannerTitle
             label: "Holiday banner title"
             type: string
