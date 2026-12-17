@@ -173,3 +173,13 @@ form .hint a { color:var(--on-dark); }
 .example .bad strong::before { content:"✕ "; color:#a0574a; }
 @media (max-width: 600px) { .example-pair { gap:.75rem; } .example figcaption { font-size:.9rem; } }
 form label.check a { color:var(--on-dark); }
+dialog.confirm { max-height:calc(100vh - 2rem); overflow:auto; }
+.confirm-prices { border:1px solid #d9d4cb; padding:1rem 1.25rem; margin:0 0 1.25rem; background:#fff; }
+.confirm-prices h4 { font-family:var(--serif); font-weight:400; font-size:1.2rem; margin:0 0 .4rem; }
+.confirm-prices p { margin:0 0 .5rem; font-size:.95rem; color:var(--muted); }
+.confirm-prices ul { margin:0; padding-left:1.2rem; }
+.how-prices { max-width:52rem; margin-top:2.5rem; padding:1.75rem 2rem; border:1px solid #d9d4cb; background:#fff; }
+.how-prices h3 { font-size:1.75rem; margin-bottom:.6rem; }
+.how-prices p { color:var(--muted); margin:0 0 .75rem; }
+.how-prices ul { margin:0 0 1.25rem; padding-left:1.2rem; }
+@media (max-width: 600px) { .how-prices { padding:1.25rem; } }

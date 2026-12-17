@@ -26,10 +26,11 @@
     "contactTitle": "Let’s Create Together",
     "contactText": "Ready to bring your beloved companion to life in a timeless portrait? Whether you're looking for a custom pet portrait or a memorial tribute, reach out today to discuss your commission.",
     "readGuideText": "I have read",
-    "readGuideLink": "How It Works and the photo tips",
+    "readGuideLink": "How It Works, the prices and the photo tips",
     "confirmTitle": "Before you send",
+    "confirmPricesTitle": "Prices",
     "confirmText": "",
-    "confirmAgree": "I have read and understand this",
+    "confirmAgree": "I have read and agree to the prices and terms above",
     "confirmSend": "Send request",
     "confirmBack": "Go back",
     "bannerTitle": "Limited Gallery Slots for the Holidays",
@@ -94,6 +95,8 @@
         "text": "Your finished portrait is carefully packed and shipped to your door."
       }
     ],
+    "pricesTitle": "What It Costs",
+    "pricesLink": "See full pricing",
     "photosTitle": "Taking Great Photos",
     "photosIntro": "I paint from your photos, so they make a big difference. Phone photos are perfect, as long as they follow these tips.",
     "tips": [

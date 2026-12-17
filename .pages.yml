@@ -166,11 +166,15 @@ content:
             type: string
           - name: confirmTitle
             label: "Pop-up before sending: title"
-            description: "Shown when someone clicks Submit on the request form, before it is sent."
+            description: "Shown when someone clicks Submit on the request form, before it is sent. The pop-up always shows your price list (from the Pricing page) and your terms."
+            type: string
+          - name: confirmPricesTitle
+            label: "Pop-up before sending: prices heading"
+            description: "The prices themselves come from Pricing page > Price list, so you only update them in one place."
             type: string
           - name: confirmText
             label: "Pop-up before sending: message"
-            description: "Leave empty to turn the pop-up off. For example: I reply within 3 days. A 50% deposit is needed to start."
+            description: "Your terms, for example: A 50% deposit is needed to start. Final price is confirmed by email."
             type: text
           - name: confirmAgree
             label: "Pop-up tick box text"
@@ -287,6 +291,13 @@ content:
               - name: text
                 label: "Step text"
                 type: text
+          - name: pricesTitle
+            label: "Prices heading"
+            description: "The prices shown here come from Pricing page > Price list."
+            type: string
+          - name: pricesLink
+            label: "Link to the Pricing page"
+            type: string
           - name: photosTitle
             label: "Photo tips heading"
             type: string
