@@ -83,6 +83,9 @@
             <span class="hint">If a professional photographer took it, I'll credit them when sharing the portrait.</span>
           </label>
           <label class="full check"><input type="checkbox" name="photo_permission" value="yes"> I took this photo, or I have permission to use it</label>
+          <!-- Filled in when the visitor ticks the box in the pop-up, so the artist's email shows it. -->
+          <input type="hidden" name="terms_agreed" value="">
+          <input type="hidden" name="terms_shown" value="">
           <button class="btn btn-light" type="submit">Submit</button>
         </form>
         <!-- Pop-up shown before a request is sent. Text comes from content/site.json
@@ -90,6 +93,7 @@
         <dialog id="send-confirm" class="confirm" aria-labelledby="confirm-title">
           <h3 id="confirm-title"></h3>
           <p id="confirm-text"></p>
+          <label class="check confirm-check"><input type="checkbox" id="confirm-agree"> <span id="confirm-agree-label">I have read and understand this</span></label>
           <div class="confirm-actions">
             <button type="button" class="btn" id="confirm-send">Send request</button>
             <button type="button" class="btn btn-light" id="confirm-back">Go back</button>

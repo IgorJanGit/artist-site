@@ -165,6 +165,10 @@ content:
             label: "Pop-up before sending: message"
             description: "Leave empty to turn the pop-up off. For example: I reply within 3 days. A 50% deposit is needed to start."
             type: text
+          - name: confirmAgree
+            label: "Pop-up tick box text"
+            description: "Visitors must tick this box before they can send."
+            type: string
           - name: confirmSend
             label: "Pop-up button to send"
             type: string

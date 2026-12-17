@@ -137,3 +137,6 @@ dialog.confirm p { white-space:pre-line; margin:0 0 1.5rem; }
 .confirm-actions { display:flex; flex-wrap:wrap; gap:.75rem; }
 .confirm-actions .btn-light { border:1px solid var(--line); }
 @media (max-width:600px) { .confirm-actions .btn { flex:1 1 100%; padding:.8rem 1rem; } }
+.confirm-check { display:flex; gap:.6rem; align-items:flex-start; margin:0 0 1.5rem; font-weight:500; cursor:pointer; }
+.confirm-check input { width:1.25rem; height:1.25rem; margin-top:.15rem; flex:none; }
+.confirm-actions .btn:disabled { opacity:.4; cursor:not-allowed; }
