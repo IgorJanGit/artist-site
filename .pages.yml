@@ -3,9 +3,16 @@
 # Saving there commits to GitHub, and Netlify redeploys the site.
 
 media:
-  input: images/gallery
-  output: /images/gallery
-  extensions: [jpg, jpeg, png, webp]
+  - name: gallery
+    label: Gallery photos
+    input: images/gallery
+    output: /images/gallery
+    extensions: [jpg, jpeg, png, webp]
+  - name: site
+    label: Home page pictures
+    input: images/site
+    output: /images/site
+    extensions: [jpg, jpeg, png, webp]
 
 content:
   - name: gallery
@@ -28,6 +35,8 @@ content:
             description: 'Upload a photo from your phone or computer (JPG or PNG).'
             type: image
             required: true
+            options:
+              media: gallery
           - name: title
             label: Title
             description: 'For example: Golden retriever, oil'
@@ -48,4 +57,179 @@ content:
           - name: creditNote
             label: Credit note
             description: 'Optional. For example: Used with permission'
+            type: string
+
+  - name: site
+    label: Site text
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: studio
+        label: "Studio name and footer"
+        description: "Shown on every page."
+        type: object
+        fields:
+          - name: name
+            label: "Studio name"
+            type: string
+          - name: footer
+            label: "Footer text"
+            type: string
+            description: "Shown after the © at the bottom of every page."
+          - name: footerLink
+            label: "Footer link text"
+            type: string
+      - name: home
+        label: "Home page"
+        description: "Top to bottom, in the order they appear on the page. Leave a picture empty to keep the current one."
+        type: object
+        fields:
+          - name: heroImage
+            label: "Big picture at the top"
+            description: "Best as a square or tall photo."
+            type: image
+            options:
+              media: site
+          - name: eyebrow
+            label: "Small text above the title"
+            type: string
+          - name: heroTitle
+            label: "Main title"
+            type: string
+          - name: heroText
+            label: "Text under the title"
+            type: text
+          - name: heroButton
+            label: "Button text"
+            type: string
+          - name: processTitle
+            label: "Section title (Commission Process)"
+            type: string
+          - name: card1Image
+            label: "Card 1 picture"
+            description: "Wide photo works best."
+            type: image
+            options:
+              media: site
+          - name: card1Title
+            label: "Card 1 title"
+            type: string
+          - name: card1Text
+            label: "Card 1 text"
+            type: text
+          - name: card1Link
+            label: "Card 1 link text"
+            type: string
+          - name: card2Image
+            label: "Card 2 picture"
+            description: "Wide photo works best."
+            type: image
+            options:
+              media: site
+          - name: card2Title
+            label: "Card 2 title"
+            type: string
+          - name: card2Text
+            label: "Card 2 text"
+            type: text
+          - name: card2Link
+            label: "Card 2 link text"
+            type: string
+          - name: card3Image
+            label: "Card 3 picture"
+            description: "Wide photo works best."
+            type: image
+            options:
+              media: site
+          - name: card3Title
+            label: "Card 3 title"
+            type: string
+          - name: card3Text
+            label: "Card 3 text"
+            type: text
+          - name: card3Link
+            label: "Card 3 link text"
+            type: string
+          - name: contactTitle
+            label: "Request form title"
+            type: string
+          - name: contactText
+            label: "Request form text"
+            type: text
+          - name: bannerTitle
+            label: "Holiday banner title"
+            type: string
+          - name: bannerText
+            label: "Holiday banner text"
+            type: text
+          - name: bannerButton
+            label: "Holiday banner button"
+            type: string
+      - name: portfolio
+        label: "Portfolio page"
+        description: "Text above the gallery."
+        type: object
+        fields:
+          - name: title
+            label: "Page title"
+            type: string
+          - name: intro
+            label: "Text under the title"
+            type: text
+          - name: heading
+            label: "Gallery heading"
+            type: string
+          - name: text
+            label: "Gallery text"
+            type: text
+      - name: pricing
+        label: "Pricing page"
+        description: "Prices, process steps and memorials."
+        type: object
+        fields:
+          - name: title
+            label: "Page title"
+            type: string
+          - name: pricingTitle
+            label: "Pricing heading"
+            type: string
+          - name: pricingText
+            label: "Pricing text"
+            type: text
+          - name: prices
+            label: "Price list"
+            description: "One line per price, for example: Oil portrait, small: from $150"
+            type: string
+            list: true
+          - name: processTitle
+            label: "Process heading"
+            type: string
+          - name: steps
+            label: "Process steps"
+            description: "One step per line, in order."
+            type: string
+            list: true
+          - name: memorialsTitle
+            label: "Memorials heading"
+            type: string
+          - name: memorialsText
+            label: "Memorials text"
+            type: text
+          - name: button
+            label: "Button text"
+            type: string
+      - name: thanks
+        label: "Thank-you page"
+        description: "Shown after someone sends a request."
+        type: object
+        fields:
+          - name: title
+            label: "Title"
+            type: string
+          - name: text
+            label: "Text"
+            type: text
+          - name: button
+            label: "Button text"
             type: string

@@ -13,7 +13,7 @@
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a class="logo" href="index.html"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14c-3 1-5 5-4 9 1 2 3 2 4 0l2-5"/><path d="M11 12c3-4 11-5 16-1 3 2 4 6 4 10 0 6-4 11-10 11s-10-4-10-9c0-4 0-8 0-11z"/><circle cx="17" cy="19" r="1"/><circle cx="25" cy="19" r="1"/><path d="M19 25c1 1 3 1 4 0"/><path d="M31 15c3 1 5 5 4 9"/></svg><span>Giseli<br>Studio</span></a>
+      <a class="logo" href="index.html"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14c-3 1-5 5-4 9 1 2 3 2 4 0l2-5"/><path d="M11 12c3-4 11-5 16-1 3 2 4 6 4 10 0 6-4 11-10 11s-10-4-10-9c0-4 0-8 0-11z"/><circle cx="17" cy="19" r="1"/><circle cx="25" cy="19" r="1"/><path d="M19 25c1 1 3 1 4 0"/><path d="M31 15c3 1 5 5 4 9"/></svg><span data-logo>Giseli<br>Studio</span></a>
       <nav class="main">
         <a href="index.html">Home</a>
         <a href="portfolio.html">Portfolio</a>
@@ -25,33 +25,34 @@
   <main>
     <section>
       <div class="wrap prose">
-        <h1>Pricing &amp; Process</h1>
-        <h2 id="pricing">Pricing</h2>
-        <p>Prices depend on size and level of detail. Final quotes are confirmed by email.</p>
-        <ul>
+        <h1 data-text="pricing.title">Pricing &amp; Process</h1>
+        <h2 id="pricing" data-text="pricing.pricingTitle">Pricing</h2>
+        <p data-text="pricing.pricingText">Prices depend on size and level of detail. Final quotes are confirmed by email.</p>
+        <ul data-list="pricing.prices">
           <li>Sketch portrait: from $__</li>
           <li>Oil portrait, small: from $__</li>
           <li>Oil portrait, large: from $__</li>
           <li>Each additional pet: +$__</li>
         </ul>
-        <h2 id="process">Process</h2>
-        <ol>
+        <h2 id="process" data-text="pricing.processTitle">Process</h2>
+        <ol data-list="pricing.steps">
           <li>Send a request with a few clear photos of your pet.</li>
           <li>I reply by email with a quote and a timeline.</li>
           <li>Once the deposit is paid, I start painting and share progress along the way.</li>
           <li>Your finished portrait is carefully packed and shipped.</li>
         </ol>
-        <h2 id="memorials">Memorials</h2>
-        <p>For pets who have passed, I work gently from your favourite photos to create a lasting tribute.</p>
-        <p><a class="btn" href="index.html#contact">Request a Portrait</a></p>
+        <h2 id="memorials" data-text="pricing.memorialsTitle">Memorials</h2>
+        <p data-text="pricing.memorialsText">For pets who have passed, I work gently from your favourite photos to create a lasting tribute.</p>
+        <p><a class="btn" href="index.html#contact" data-text="pricing.button">Request a Portrait</a></p>
       </div>
     </section>
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <span>&copy; Giseli Studio. All artwork is the artist's own.</span>
-      <a href="index.html#contact">Request a portrait</a>
+      <span>&copy; <span data-studio>Giseli Studio</span>. <span data-text="studio.footer">All artwork is the artist's own.</span></span>
+      <a href="index.html#contact" data-text="studio.footerLink">Request a portrait</a>
     </div>
   </footer>
+  <script src="js/site-text.js"></script>
 </body>
 </html>

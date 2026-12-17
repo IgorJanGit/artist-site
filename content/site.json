@@ -1,0 +1,64 @@
+{
+  "studio": {
+    "name": "Giseli Studio",
+    "footer": "All artwork is the artist's own.",
+    "footerLink": "Request a portrait"
+  },
+  "home": {
+    "heroImage": "",
+    "eyebrow": "01 Studio",
+    "heroTitle": "Capturing Eternal Bonds",
+    "heroText": "Elevate your pet's story with bespoke oil portraits that celebrate their unique spirit and timeless companionship.",
+    "heroButton": "View Portfolio",
+    "processTitle": "Commission Process",
+    "card1Image": "",
+    "card1Title": "Process",
+    "card1Text": "From initial consultation to the final brushstroke, I guide you through every step of creating a timeless piece that captures your pet's unique spirit.",
+    "card1Link": "Learn More",
+    "card2Image": "",
+    "card2Title": "Pricing",
+    "card2Text": "Commissions are tailored to your pet's size and the level of detail you want. Flexible packages make sure your artwork fits your budget.",
+    "card2Link": "View Packages",
+    "card3Image": "",
+    "card3Title": "Memorials",
+    "card3Text": "For those who wish to honor a beloved companion, I create custom memorial portraits that serve as a lasting tribute to their legacy.",
+    "card3Link": "Honor Your Pet",
+    "contactTitle": "Let’s Create Together",
+    "contactText": "Ready to bring your beloved companion to life in a timeless portrait? Whether you're looking for a custom pet portrait or a memorial tribute, reach out today to discuss your commission.",
+    "bannerTitle": "Limited Gallery Slots for the Holidays",
+    "bannerText": "Holiday commissions fill up fast. Reserve your spot early to receive your portrait in time.",
+    "bannerButton": "Reserve a Slot"
+  },
+  "portfolio": {
+    "title": "Curated Portraits",
+    "intro": "A collection of timeless artwork capturing the essence of beloved companions through an editorial lens.",
+    "heading": "My Portfolio",
+    "text": "Welcome to my portfolio. Here you'll find a selection of my work. Explore my projects to learn more about what I do."
+  },
+  "pricing": {
+    "title": "Pricing & Process",
+    "pricingTitle": "Pricing",
+    "pricingText": "Prices depend on size and level of detail. Final quotes are confirmed by email.",
+    "prices": [
+      "Sketch portrait: from $__",
+      "Oil portrait, small: from $__",
+      "Oil portrait, large: from $__",
+      "Each additional pet: +$__"
+    ],
+    "processTitle": "Process",
+    "steps": [
+      "Send a request with a few clear photos of your pet.",
+      "I reply by email with a quote and a timeline.",
+      "Once the deposit is paid, I start painting and share progress along the way.",
+      "Your finished portrait is carefully packed and shipped."
+    ],
+    "memorialsTitle": "Memorials",
+    "memorialsText": "For pets who have passed, I work gently from your favourite photos to create a lasting tribute.",
+    "button": "Request a Portrait"
+  },
+  "thanks": {
+    "title": "Thank you!",
+    "text": "Your request was sent. You'll get a reply by email soon.",
+    "button": "Browse the Portfolio"
+  }
+}

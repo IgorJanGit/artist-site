@@ -106,8 +106,12 @@ artist-site/
 ├── images/card-*.jpg     Images for the three process cards
 ├── css/style.css         All styles
 ├── js/gallery.js         Loads the gallery from JSON
+├── js/site-text.js       Fills page text and home pictures from content/site.json
+├── content/site.json     All page text and home pictures (edited in Pages CMS > Site text)
+├── .pages.yml            Pages CMS setup: Gallery and Site text sections
 ├── content/gallery.json  List of artworks (title, year, image)
-└── images/gallery/       Uploaded artwork images
+├── images/gallery/       Uploaded artwork images
+└── images/site/          Home page pictures uploaded in Pages CMS
 ```
 
 ## Getting started
@@ -124,7 +128,11 @@ Requirements: [VS Code](https://code.visualstudio.com/) and, optionally, [Node.j
 
 Opening the HTML file by double-clicking it will not load the gallery, because browsers block reading the JSON file that way.
 
-## Adding artwork (developer only, until the admin is set up)
+## Editing text by hand (developer)
+
+Page text lives in `content/site.json`. Each element in the HTML has a `data-text` key (for example `data-text="home.heroTitle"`) and keeps the same text as a fallback. When you change wording, update both, or just the JSON.
+
+## Adding artwork by hand (developer)
 
 1. Put the image in `images/gallery/`, for example `images/gallery/dragon.jpg`.
 2. Add an entry to `content/gallery.json`:
