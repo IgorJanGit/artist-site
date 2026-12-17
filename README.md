@@ -100,6 +100,7 @@ artist-site/
 ├── index.html            Home: hero, commission process, request form, holiday banner
 ├── portfolio.html        Portfolio gallery
 ├── about.html            Pricing, process and memorials
+├── how-it-works.html     Process steps, photo tips, good vs not so good example photos
 ├── request.html          Redirects to the form on the home page
 ├── thanks.html           Shown after the form is sent
 ├── images/hero.jpg       Home hero image (add it; a placeholder shows until then)

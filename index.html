@@ -17,6 +17,7 @@
       <nav class="main">
         <a href="index.html" aria-current="page">Home</a>
         <a href="portfolio.html">Portfolio</a>
+        <a href="how-it-works.html">How It Works</a>
         <a href="about.html">Pricing</a>
         <a href="index.html#contact">Contact</a>
       </nav>
@@ -77,12 +78,15 @@
           <label class="full">Message
             <textarea name="message" placeholder="Tell me more about your pet and your vision for the portrait..."></textarea>
           </label>
-          <label class="full">Photo of your pet (optional) <input type="file" name="reference" accept="image/*"></label>
+          <label class="full">Photo of your pet (optional) <input type="file" name="reference" accept="image/*">
+            <span class="hint">Good photos make a better portrait. See the <a href="how-it-works.html#photos" target="_blank" rel="noopener">photo tips</a> (opens in a new tab).</span>
+          </label>
           <label class="full">Who took the photo? (optional)
             <input name="photo_credit" placeholder="For example: I did, or the photographer's name">
             <span class="hint">If a professional photographer took it, I'll credit them when sharing the portrait.</span>
           </label>
           <label class="full check"><input type="checkbox" name="photo_permission" value="yes"> I took this photo, or I have permission to use it</label>
+          <label class="full check"><input type="checkbox" name="read_guide" value="yes" required> <span><span data-text="home.readGuideText">I have read</span> <a href="how-it-works.html" target="_blank" rel="noopener" data-text="home.readGuideLink">How It Works and the photo tips</a> *</span></label>
           <!-- Filled in when the visitor ticks the box in the pop-up, so the artist's email shows it. -->
           <input type="hidden" name="terms_agreed" value="">
           <input type="hidden" name="terms_shown" value="">

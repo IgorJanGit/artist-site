@@ -140,3 +140,36 @@ dialog.confirm p { white-space:pre-line; margin:0 0 1.5rem; }
 .confirm-check { display:flex; gap:.6rem; align-items:flex-start; margin:0 0 1.5rem; font-weight:500; cursor:pointer; }
 .confirm-check input { width:1.25rem; height:1.25rem; margin-top:.15rem; flex:none; }
 .confirm-actions .btn:disabled { opacity:.4; cursor:not-allowed; }
+
+/* How it works page */
+.how-steps { padding-top:2rem; }
+.steps { list-style:none; counter-reset:step; padding:0; margin:0; max-width:52rem; display:grid; gap:0; }
+.steps li { counter-increment:step; display:grid; grid-template-columns:5rem 1fr; column-gap:1.5rem; border-top:1px solid #d9d4cb; padding:1.5rem 0; }
+.steps li > * { grid-column:2; }
+.steps li::before { content:counter(step, decimal-leading-zero); grid-column:1; grid-row:1 / span 2; font-family:var(--serif); font-size:2.75rem; color:var(--tan); line-height:1; }
+.steps h3 { font-size:1.45rem; margin-bottom:.6rem; }
+.steps p { color:var(--muted); margin:0; }
+.how-photos { background:#f1eee8; }
+.how-photos .lead { max-width:42rem; font-size:1.15rem; margin:0 0 3rem; }
+.tips { display:grid; grid-template-columns:repeat(3, 1fr); gap:2.5rem 1.75rem; margin-bottom:3rem; }
+.tip img { width:100%; aspect-ratio:4/3; object-fit:cover; margin-bottom:1.25rem; background:#e9e5de; }
+.tip h3 { font-size:1.45rem; margin-bottom:.6rem; }
+.tip p { color:var(--muted); margin:0; }
+.memorial-note { max-width:42rem; font-style:italic; margin:0 0 2rem; }
+form .hint a { color:var(--on-dark); }
+@media (max-width: 900px) { .tips { grid-template-columns:1fr 1fr; } }
+@media (max-width: 600px) { .tips { grid-template-columns:1fr; gap:2rem; } .steps li { grid-template-columns:3.25rem 1fr; column-gap:1rem; } .steps li::before { font-size:2rem; } }
+.examples-title { margin-top:1rem; }
+.examples { display:grid; gap:3rem; margin-bottom:3rem; }
+.example h3 { font-size:1.6rem; margin-bottom:1rem; }
+.example-pair { display:grid; grid-template-columns:1fr 1fr; gap:1.25rem; }
+.example figure { margin:0; }
+.example img { width:100%; aspect-ratio:4/3; object-fit:cover; background:#e9e5de; border-top:5px solid; }
+.example .good img { border-color:#5c7356; }
+.example .bad img { border-color:#a0574a; }
+.example figcaption { margin-top:.75rem; color:var(--muted); }
+.example figcaption strong { display:block; font-weight:500; color:var(--ink); margin-bottom:.2rem; }
+.example .good strong::before { content:"✓ "; color:#5c7356; }
+.example .bad strong::before { content:"✕ "; color:#a0574a; }
+@media (max-width: 600px) { .example-pair { gap:.75rem; } .example figcaption { font-size:.9rem; } }
+form label.check a { color:var(--on-dark); }

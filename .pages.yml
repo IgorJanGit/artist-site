@@ -157,6 +157,13 @@ content:
           - name: contactText
             label: "Request form text"
             type: text
+          - name: readGuideText
+            label: "Form tick box: text before the link"
+            description: "Visitors must tick this box before they can send. For example: I have read"
+            type: string
+          - name: readGuideLink
+            label: "Form tick box: link to How It Works"
+            type: string
           - name: confirmTitle
             label: "Pop-up before sending: title"
             description: "Shown when someone clicks Submit on the request form, before it is sent."
@@ -247,6 +254,101 @@ content:
             type: string
           - name: text
             label: "Text"
+            type: text
+          - name: button
+            label: "Button text"
+            type: string
+      - name: howItWorks
+        label: "How It Works page"
+        description: "The process steps and photo tips. Leave a tip picture empty if you don't have one."
+        type: object
+        fields:
+          - name: title
+            label: "Page title"
+            type: string
+          - name: intro
+            label: "Text under the title"
+            type: text
+          - name: stepsTitle
+            label: "Process heading"
+            type: string
+          - name: steps
+            label: "Process steps"
+            description: "In order. Add, remove or drag to reorder."
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{index}. {title}"
+            fields:
+              - name: title
+                label: "Step title"
+                type: string
+              - name: text
+                label: "Step text"
+                type: text
+          - name: photosTitle
+            label: "Photo tips heading"
+            type: string
+          - name: photosIntro
+            label: "Photo tips intro"
+            type: text
+          - name: tips
+            label: "Photo tips"
+            description: "Each tip can have an example picture, for example a good photo next to a blurry one."
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{index}. {title}"
+            fields:
+              - name: image
+                label: "Example picture (optional)"
+                type: image
+                options:
+                  media: site
+              - name: title
+                label: "Tip title"
+                type: string
+              - name: text
+                label: "Tip text"
+                type: text
+          - name: examplesTitle
+            label: "Example photos heading"
+            type: string
+          - name: examplesIntro
+            label: "Example photos intro"
+            type: text
+          - name: examples
+            label: "Example photos (good vs not so good)"
+            description: "Each example shows a good photo next to a not so good one, with a short reason under each. Until you upload a picture, a grey placeholder shows."
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{index}. {topic}"
+            fields:
+              - name: topic
+                label: "Topic (for example: Lighting)"
+                type: string
+              - name: goodImage
+                label: "Good photo"
+                type: image
+                options:
+                  media: site
+              - name: goodText
+                label: "Why it's good"
+                type: text
+              - name: badImage
+                label: "Not so good photo"
+                type: image
+                options:
+                  media: site
+              - name: badText
+                label: "Why it's not so good"
+                type: text
+          - name: memorialText
+            label: "Note for memorial portraits"
             type: text
           - name: button
             label: "Button text"

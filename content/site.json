@@ -25,6 +25,8 @@
     "card3Link": "Honor Your Pet",
     "contactTitle": "Let’s Create Together",
     "contactText": "Ready to bring your beloved companion to life in a timeless portrait? Whether you're looking for a custom pet portrait or a memorial tribute, reach out today to discuss your commission.",
+    "readGuideText": "I have read",
+    "readGuideLink": "How It Works and the photo tips",
     "confirmTitle": "Before you send",
     "confirmText": "",
     "confirmAgree": "I have read and understand this",
@@ -65,5 +67,93 @@
     "title": "Thank you!",
     "text": "Your request was sent. You'll get a reply by email soon.",
     "button": "Browse the Portfolio"
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "intro": "Every portrait starts with your photos. The better the photo, the more detail I can bring into the painting, so here is how the process works and how to take photos that make a great portrait.",
+    "stepsTitle": "The Process",
+    "steps": [
+      {
+        "title": "Send your request",
+        "text": "Fill in the request form with your pet's name, a few words about your idea, and your best photo."
+      },
+      {
+        "title": "Get a quote",
+        "text": "I check your photos and reply by email with a price, a timeline, and any extra photos I need."
+      },
+      {
+        "title": "Pay the deposit",
+        "text": "Once you're happy with the quote, a deposit reserves your spot and I start painting."
+      },
+      {
+        "title": "Follow the progress",
+        "text": "I share progress along the way, so you can see your portrait come to life."
+      },
+      {
+        "title": "Receive your portrait",
+        "text": "Your finished portrait is carefully packed and shipped to your door."
+      }
+    ],
+    "photosTitle": "Taking Great Photos",
+    "photosIntro": "I paint from your photos, so they make a big difference. Phone photos are perfect, as long as they follow these tips.",
+    "tips": [
+      {
+        "image": "",
+        "title": "Use natural light",
+        "text": "Take photos near a window or outside on a bright, cloudy day. Turn off the flash, as it flattens colours and causes glowing eyes."
+      },
+      {
+        "image": "",
+        "title": "Get down to their eye level",
+        "text": "Kneel or sit so the camera is level with your pet's eyes. Photos taken from above make pets look smaller and distorted."
+      },
+      {
+        "image": "",
+        "title": "Keep it sharp and close",
+        "text": "Tap the screen on your pet's eyes to focus. Fill most of the photo with your pet instead of zooming in afterwards."
+      },
+      {
+        "image": "",
+        "title": "Show their true colours",
+        "text": "Avoid filters, edits and strong coloured light, so I can match their coat and eye colour exactly."
+      },
+      {
+        "image": "",
+        "title": "Send the original file",
+        "text": "Upload the original photo, not a screenshot or a photo sent through social media, which lowers the quality."
+      },
+      {
+        "image": "",
+        "title": "Send a few extras",
+        "text": "A couple of extra photos showing markings, ears or a favourite pose help me get every detail right."
+      }
+    ],
+    "examplesTitle": "Good Photo, Not So Good",
+    "examplesIntro": "A few examples of photos that work well, and ones that make painting harder.",
+    "examples": [
+      {
+        "topic": "Lighting",
+        "goodImage": "",
+        "goodText": "Soft daylight from a window shows the true coat colour and a natural sparkle in the eyes.",
+        "badImage": "",
+        "badText": "Flash or a dark room flattens the fur, hides detail and can make the eyes glow."
+      },
+      {
+        "topic": "Angle",
+        "goodImage": "",
+        "goodText": "Taken at eye level, so their face and body look natural.",
+        "badImage": "",
+        "badText": "Taken from above, so the head looks too big and the body too small."
+      },
+      {
+        "topic": "Focus",
+        "goodImage": "",
+        "goodText": "Sharp eyes and whiskers, with the pet filling most of the photo.",
+        "badImage": "",
+        "badText": "Blurry, too far away or zoomed in afterwards, so the detail is lost."
+      }
+    ],
+    "memorialText": "Painting a pet who has passed? Send the clearest photos you have, even if they aren't perfect. I'll let you know which ones work best.",
+    "button": "Request a Portrait"
   }
 }
